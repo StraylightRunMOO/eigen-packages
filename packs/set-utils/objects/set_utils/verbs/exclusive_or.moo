@@ -3,8 +3,13 @@
 // $set_utils:exclusive_or/xor(@sets) => LIST
 // Elements that appear in exactly one argument. {} if no args.
 // Two sets: (A union B) minus (A intersection B).
-if (!args)
+n = length(args);
+if (n == 0)
   return {};
+elseif (n == 1)
+  return args[1];
+elseif (n == 2)
+  return symmetric_difference(args[1], args[2]);
 endif
 {set, @rest} = args;
 so_far = set;

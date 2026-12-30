@@ -5,7 +5,7 @@ Stock packs for a fresh EigenMOO. Apply with the Layer 1 builtins (no git requir
 `db/eigenboot.db` already has `$root_class` as **#1**. Install `$generic_utils` before the other `*-utils` packs; they are its children.
 
 ```
-pkg                         list catalog (25 packs)
+pkg                         list catalog (26 packs)
 pkg all                     install every catalog pack
 pkg generic-utils
 pkg string-utils
@@ -40,6 +40,7 @@ Bare names resolve under the configured package catalog if they are not already 
 | `list-utils` | `$list_utils` | `$generic_utils` | ToastCore + LambdaCore + GhostCore/enCore extras |
 | `set-utils` | `$set_utils` | `$generic_utils` | ToastCore |
 | `math-utils` | `$math_utils`, `$trig_utils` | `$generic_utils` | ToastCore + LambdaCore `pow`/`sqrt`/`AND`/`OR`/`XOR` + SR clamp/stats/rand_*/halton |
+| `primitive-protos` | `$generic_proto`, `$int_proto`, `$float_proto`, `$str_proto`, `$list_proto`, `$map_proto`, `$set_proto`, `$err_proto`, `$call_proto`, `$complex_proto`, `$obj_proto` | `$root_class` / `$generic_proto` | SR-style primitive verb dispatch (`"foo":uppercase()`, `{3,1,2}:sort()`) |
 | `time-utils` | `$time_utils` | `$generic_utils` | ToastCore |
 | `match-utils` | `$match_utils` | `$generic_utils` | ToastCore |
 | `object-utils` | `$object_utils` | `$generic_utils` | ToastCore |
@@ -67,6 +68,7 @@ Bare names resolve under the configured package catalog if they are not already 
 | `string-utils-tests` | `$string_tests` | `$root_class` | `$pkg:test("string-utils")`; not in catalog |
 | `list-utils-tests` | `$list_tests` | `$root_class` | `$pkg:test("list-utils")`; not in catalog |
 | `math-utils-tests` | `$math_tests` | `$root_class` | `$pkg:test("math-utils")` (also `$trig_utils`); not in catalog |
+| `primitive-protos-tests` | `$proto_tests` | `$root_class` | `$pkg:test("primitive-protos")`; not in catalog |
 | `time-utils-tests` | `$time_tests` | `$root_class` | `$pkg:test("time-utils")`; not in catalog |
 | `convert-utils-tests` | `$convert_tests` | `$root_class` | `$pkg:test("convert-utils")`; not in catalog |
 | `seq-utils-tests` | `$seq_tests` | `$root_class` | `$pkg:test("seq-utils")`; not in catalog |

@@ -1,0 +1,10 @@
+{
+    "help_msg": {
+        "perms": "rc",
+        "value": [
+            "$generic_proto — parent of primitive prototypes.",
+            "Verb calls on INT/FLOAT/STR/LIST/MAP/SET/ERR/CALL/COMPLEX values",
+            "dispatch here (via $int_proto etc.) with this bound to the value."
+        ]
+    }
+}

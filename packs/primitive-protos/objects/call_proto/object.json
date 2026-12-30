@@ -1,0 +1,12 @@
+{
+  "id": "call_proto",
+  "name": "Call Proto",
+  "cored": "call_proto",
+  "parents": [
+    "generic_proto"
+  ],
+  "flags": [
+    "readable",
+    "fertile"
+  ]
+}

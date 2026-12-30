@@ -8,6 +8,7 @@
       "list-utils",
       "set-utils",
       "math-utils",
+      "primitive-protos",
       "time-utils",
       "match-utils",
       "object-utils",

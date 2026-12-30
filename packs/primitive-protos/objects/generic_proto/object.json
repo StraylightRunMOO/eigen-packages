@@ -1,0 +1,12 @@
+{
+  "id": "generic_proto",
+  "name": "Generic Proto",
+  "cored": "generic_proto",
+  "parents": [
+    "$root_class"
+  ],
+  "flags": [
+    "readable",
+    "fertile"
+  ]
+}

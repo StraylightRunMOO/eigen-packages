@@ -1,0 +1,12 @@
+{
+  "id": "float_proto",
+  "name": "Float Proto",
+  "cored": "float_proto",
+  "parents": [
+    "generic_proto"
+  ],
+  "flags": [
+    "readable",
+    "fertile"
+  ]
+}

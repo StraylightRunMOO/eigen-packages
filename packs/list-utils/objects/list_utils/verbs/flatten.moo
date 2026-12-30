@@ -3,7 +3,6 @@
 // $list_utils:flatten(list_of_lists) => LIST
 // Concatenate nested lists into one list; non-list elements kept as-is.
 lst = args[1];
-// Copied from $quinn_utils (#34283):unroll by Quinn (#19845) Mon Mar  8 09:29:03 1993 PST
 out = {};
 stack = {{lst, 1}};
 while (stack)

@@ -16,6 +16,5 @@ else
     endif
   endfor
 endif
-// Copied from APHiD (#33119):longest Sun May  9 21:00:18 1993 PDT
 return result;
 .

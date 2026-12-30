@@ -1,0 +1,12 @@
+{
+  "id": "int_proto",
+  "name": "Integer Proto",
+  "cored": "int_proto",
+  "parents": [
+    "generic_proto"
+  ],
+  "flags": [
+    "readable",
+    "fertile"
+  ]
+}

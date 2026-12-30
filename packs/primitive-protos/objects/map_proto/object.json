@@ -1,0 +1,12 @@
+{
+  "id": "map_proto",
+  "name": "Map Proto",
+  "cored": "map_proto",
+  "parents": [
+    "generic_proto"
+  ],
+  "flags": [
+    "readable",
+    "fertile"
+  ]
+}

@@ -6,12 +6,12 @@
 dx = tofloat(p2[1] - p1[1]);
 dy = tofloat(p2[2] - p1[2]);
 dz = length(p1) >= 3 && length(p2) >= 3 ? tofloat(p2[3] - p1[3]) | 0.0;
-xy = atan2(dx, dy) * 57.2957795130823;
+xy = atan(dx, dy) * 57.2957795130823;
 if (xy < 0.0)
   xy = xy + 360.0;
 endif
 if (dz == 0.0)
   return {xy, 0.0};
 endif
-return {xy, atan2(dz, sqrt(dx * dx + dy * dy)) * 57.2957795130823};
+return {xy, atan(dz, sqrt(dx * dx + dy * dy)) * 57.2957795130823};
 .

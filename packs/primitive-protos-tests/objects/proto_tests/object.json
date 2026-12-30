@@ -1,0 +1,11 @@
+{
+  "id": "proto_tests",
+  "name": "Primitive Proto Tests",
+  "cored": "proto_tests",
+  "parents": [
+    "$root_class"
+  ],
+  "flags": [
+    "readable"
+  ]
+}

@@ -1,0 +1,12 @@
+{
+  "id": "obj_proto",
+  "name": "Object Prototype",
+  "cored": "obj_proto",
+  "parents": [
+    "generic_proto"
+  ],
+  "flags": [
+    "readable",
+    "fertile"
+  ]
+}

@@ -1,0 +1,12 @@
+{
+  "id": "str_proto",
+  "name": "String Proto",
+  "cored": "str_proto",
+  "parents": [
+    "generic_proto"
+  ],
+  "flags": [
+    "readable",
+    "fertile"
+  ]
+}

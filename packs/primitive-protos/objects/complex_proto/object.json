@@ -1,0 +1,12 @@
+{
+  "id": "complex_proto",
+  "name": "Complex Proto",
+  "cored": "complex_proto",
+  "parents": [
+    "generic_proto"
+  ],
+  "flags": [
+    "readable",
+    "fertile"
+  ]
+}

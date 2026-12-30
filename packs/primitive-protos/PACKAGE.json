@@ -1,0 +1,38 @@
+{
+    "name": "primitive-protos",
+    "version": "1.0.0",
+    "license": "MIT",
+    "objects": [
+        "generic_proto",
+        "int_proto",
+        "float_proto",
+        "str_proto",
+        "list_proto",
+        "map_proto",
+        "set_proto",
+        "err_proto",
+        "call_proto",
+        "complex_proto",
+        "obj_proto"
+    ],
+    "depends": [
+        "generic-utils",
+        "string-utils",
+        "list-utils",
+        "math-utils",
+        "command-utils"
+    ],
+    "test": "primitive-protos-tests",
+    "exclude_props": [
+        "location",
+        "contents",
+        "last_move",
+        "position"
+    ],
+    "cored_refs": [
+        "string_utils",
+        "list_utils",
+        "math_utils",
+        "command_utils"
+    ]
+}
