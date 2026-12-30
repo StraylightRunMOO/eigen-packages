@@ -1,0 +1,15 @@
+{
+  "namewidth": {
+    "perms": "rc",
+    "value": 20
+  },
+  "help_msg": {
+    "perms": "rc",
+    "value": [
+      "$generic_options \u2014 named option lists stored on players.",
+      "A list of names (true flags) and {name, value} pairs; false is omitted.",
+      ":get(options, name)  :set(options, name, value)  :parse(words)  :show(options, name)",
+      "Children: $edit_options, $prog_options, $build_options."
+    ]
+  }
+}

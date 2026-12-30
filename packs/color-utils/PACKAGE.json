@@ -1,0 +1,19 @@
+{
+  "name": "color-utils",
+  "version": "1.0.0",
+  "license": "MIT",
+  "objects": [
+    "color_utils"
+  ],
+  "depends": [
+    "generic-utils"
+  ],
+  "exclude_props": [
+    "location",
+    "contents",
+    "last_move",
+    "position"
+  ],
+  "cored_refs": [],
+  "test": "color-utils-tests"
+}

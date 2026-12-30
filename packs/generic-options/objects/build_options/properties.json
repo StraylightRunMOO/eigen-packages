@@ -1,0 +1,38 @@
+{
+  "names": {
+    "perms": "rc",
+    "value": [
+      "dig_room",
+      "dig_exit",
+      "create_flags",
+      "bi_create",
+      "recycle_warn"
+    ]
+  },
+  "extras": {
+    "perms": "rc",
+    "value": []
+  },
+  "_namelist": {
+    "perms": "rc",
+    "value": " dig_room dig_exit create_flags bi_create recycle_warn "
+  },
+  "namewidth": {
+    "perms": "rc",
+    "value": 20
+  },
+  "show_bi_create": {
+    "perms": "r",
+    "value": [
+      "@create uses the recycler when available.",
+      "@create always calls the create() builtin."
+    ]
+  },
+  "show_recycle_warn": {
+    "perms": "r",
+    "value": [
+      "@recycle does not warn about contents.",
+      "@recycle warns before recycling objects with contents."
+    ]
+  }
+}

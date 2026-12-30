@@ -11,15 +11,18 @@ elseif (typeof(time) != STR)
 endif
 time = $string_utils:explode(time)[4];
 hour = toint(time[1..2]);
+/* precision 1 is hours only: time[3..2] is the empty-slice idiom, which
+ * reverse-ranges would turn into ":4". */
+rest = precision > 1 ? time[3..precision * 3 - 1] | "";
 if (hour == 0)
-  time = "12" + time[3..precision * 3 - 1] + " a.m.";
+  time = "12" + rest + " a.m.";
 elseif (hour == 12)
   time = time[1..precision * 3 - 1] + " p.m.";
 else
   if (hour > 12)
-    time = tostr(hour - 12) + time[3..precision * 3 - 1] + " p.m.";
+    time = tostr(hour - 12) + rest + " p.m.";
   else
-    time = tostr(hour) + time[3..precision * 3 - 1] + " a.m.";
+    time = tostr(hour) + rest + " a.m.";
   endif
 endif
 return time;

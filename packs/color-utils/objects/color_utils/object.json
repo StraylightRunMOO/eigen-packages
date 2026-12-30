@@ -1,0 +1,16 @@
+{
+  "id": "color_utils",
+  "name": "Color Utilities",
+  "cored": "color_utils",
+  "parents": [
+    "$generic_utils"
+  ],
+  "flags": [
+    "readable",
+    "fertile"
+  ],
+  "cored_aliases": [
+    "c",
+    "color"
+  ]
+}

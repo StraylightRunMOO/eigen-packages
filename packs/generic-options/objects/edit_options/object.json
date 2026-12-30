@@ -1,0 +1,12 @@
+{
+  "id": "edit_options",
+  "name": "Edit Options",
+  "cored": "edit_options",
+  "parents": [
+    "generic_options"
+  ],
+  "flags": [
+    "readable",
+    "fertile"
+  ]
+}

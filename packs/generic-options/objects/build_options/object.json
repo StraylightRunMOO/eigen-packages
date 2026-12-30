@@ -1,0 +1,12 @@
+{
+  "id": "build_options",
+  "name": "Builder Options",
+  "cored": "build_options",
+  "parents": [
+    "generic_options"
+  ],
+  "flags": [
+    "readable",
+    "fertile"
+  ]
+}

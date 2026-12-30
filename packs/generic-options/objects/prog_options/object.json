@@ -1,0 +1,12 @@
+{
+  "id": "prog_options",
+  "name": "Programmer Options",
+  "cored": "prog_options",
+  "parents": [
+    "generic_options"
+  ],
+  "flags": [
+    "readable",
+    "fertile"
+  ]
+}

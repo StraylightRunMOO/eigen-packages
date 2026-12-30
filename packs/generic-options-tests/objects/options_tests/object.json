@@ -1,0 +1,11 @@
+{
+  "id": "options_tests",
+  "name": "Generic Options Tests",
+  "cored": "options_tests",
+  "parents": [
+    "$root_class"
+  ],
+  "flags": [
+    "readable"
+  ]
+}

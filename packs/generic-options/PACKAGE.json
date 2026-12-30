@@ -1,0 +1,26 @@
+{
+  "name": "generic-options",
+  "version": "1.0.0",
+  "license": "MIT",
+  "objects": [
+    "generic_options",
+    "edit_options",
+    "prog_options",
+    "build_options"
+  ],
+  "depends": [
+    "generic-utils",
+    "string-utils",
+    "list-utils",
+    "object-utils",
+    "perm-utils"
+  ],
+  "exclude_props": [
+    "location",
+    "contents",
+    "last_move",
+    "position"
+  ],
+  "cored_refs": [],
+  "test": "generic-options-tests"
+}

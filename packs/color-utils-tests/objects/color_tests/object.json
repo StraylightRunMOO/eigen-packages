@@ -1,0 +1,11 @@
+{
+  "id": "color_tests",
+  "name": "Color Utils Tests",
+  "cored": "color_tests",
+  "parents": [
+    "$root_class"
+  ],
+  "flags": [
+    "readable"
+  ]
+}

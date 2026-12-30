@@ -5,6 +5,8 @@
       "hello-utils",
       "generic-utils",
       "string-utils",
+      "generic-options",
+      "color-utils",
       "list-utils",
       "set-utils",
       "math-utils",

@@ -1,0 +1,12 @@
+{
+  "id": "generic_options",
+  "name": "Generic Options",
+  "cored": "generic_options",
+  "parents": [
+    "$generic_utils"
+  ],
+  "flags": [
+    "readable",
+    "fertile"
+  ]
+}

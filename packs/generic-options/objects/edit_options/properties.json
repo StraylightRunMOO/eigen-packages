@@ -1,0 +1,54 @@
+{
+  "names": {
+    "perms": "rc",
+    "value": [
+      "quiet_insert",
+      "eval_subs",
+      "local",
+      "no_parens"
+    ]
+  },
+  "extras": {
+    "perms": "rc",
+    "value": [
+      "parens",
+      "noisy_insert"
+    ]
+  },
+  "_namelist": {
+    "perms": "rc",
+    "value": " quiet_insert eval_subs local no_parens parens noisy_insert "
+  },
+  "namewidth": {
+    "perms": "rc",
+    "value": 20
+  },
+  "show_local": {
+    "perms": "r",
+    "value": [
+      "Use the in-MOO line editor.",
+      "Open the client local editor (#$# edit / MCP)."
+    ]
+  },
+  "show_quiet_insert": {
+    "perms": "r",
+    "value": [
+      "Be noisy about insertions in the line editor.",
+      "Stay quiet about insertions in the line editor."
+    ]
+  },
+  "show_eval_subs": {
+    "perms": "r",
+    "value": [
+      "Do not apply eval substitutions.",
+      "Apply eval substitutions."
+    ]
+  },
+  "show_no_parens": {
+    "perms": "r",
+    "value": [
+      "List verbs with parentheses.",
+      "List verbs without extra parentheses."
+    ]
+  }
+}

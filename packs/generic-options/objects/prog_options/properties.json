@@ -1,0 +1,46 @@
+{
+  "names": {
+    "perms": "rc",
+    "value": [
+      "list_all_parens",
+      "list_no_numbers",
+      "eval_time",
+      "copy_expert",
+      "verb_args",
+      "prop_flags"
+    ]
+  },
+  "extras": {
+    "perms": "rc",
+    "value": []
+  },
+  "_namelist": {
+    "perms": "rc",
+    "value": " list_all_parens list_no_numbers eval_time copy_expert verb_args prop_flags "
+  },
+  "namewidth": {
+    "perms": "rc",
+    "value": 20
+  },
+  "show_list_no_numbers": {
+    "perms": "r",
+    "value": [
+      "@list prints line numbers.",
+      "@list omits line numbers."
+    ]
+  },
+  "show_list_all_parens": {
+    "perms": "r",
+    "value": [
+      "@list uses the usual parenthesis style.",
+      "@list shows all parentheses."
+    ]
+  },
+  "show_copy_expert": {
+    "perms": "r",
+    "value": [
+      "@copy confirms before overwriting.",
+      "@copy skips the overwrite prompt."
+    ]
+  }
+}

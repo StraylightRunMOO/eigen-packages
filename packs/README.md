@@ -5,7 +5,7 @@ Stock packs for a fresh EigenMOO. Apply with the Layer 1 builtins (no git requir
 `db/eigenboot.db` already has `$root_class` as **#1**. Install `$generic_utils` before the other `*-utils` packs; they are its children.
 
 ```
-pkg                         list catalog (26 packs)
+pkg                         list catalog (28 packs)
 pkg all                     install every catalog pack
 pkg generic-utils
 pkg string-utils
@@ -37,6 +37,8 @@ Bare names resolve under the configured package catalog if they are not already 
 |------|----------|--------|--------|
 | `generic-utils` | `$generic_utils` | `$root_class` | ToastCore/LambdaCore empty common parent |
 | `string-utils` | `$string_utils` | `$generic_utils` | ToastCore + LambdaCore + GhostCore/enCore extras |
+| `generic-options` | `$generic_options`, `$edit_options`, `$prog_options`, `$build_options` | `$generic_utils` | Refactored LambdaCore/SR option lists; `$edit_options` includes `local` |
+| `color-utils` | `$color_utils`, `$c`, `$color` | `$generic_utils` | Cleaned SR `$c`: CSS named colors, `<#hex>` / `<name>` parse, chroma wraps |
 | `list-utils` | `$list_utils` | `$generic_utils` | ToastCore + LambdaCore + GhostCore/enCore extras |
 | `set-utils` | `$set_utils` | `$generic_utils` | ToastCore |
 | `math-utils` | `$math_utils`, `$trig_utils` | `$generic_utils` | ToastCore + LambdaCore `pow`/`sqrt`/`AND`/`OR`/`XOR` + SR clamp/stats/rand_*/halton |
@@ -66,6 +68,8 @@ Bare names resolve under the configured package catalog if they are not already 
 | `code-utils-tests` | `$code_tests` | `$root_class` | `$pkg:test("code-utils")` — `verb_documentation` `//` help; not in catalog |
 | `set-utils-tests` | `$set_tests` | `$root_class` | `$pkg:test("set-utils")`; not in catalog |
 | `string-utils-tests` | `$string_tests` | `$root_class` | `$pkg:test("string-utils")`; not in catalog |
+| `generic-options-tests` | `$options_tests` | `$root_class` | `$pkg:test("generic-options")`; not in catalog |
+| `color-utils-tests` | `$color_tests` | `$root_class` | `$pkg:test("color-utils")`; not in catalog |
 | `list-utils-tests` | `$list_tests` | `$root_class` | `$pkg:test("list-utils")`; not in catalog |
 | `math-utils-tests` | `$math_tests` | `$root_class` | `$pkg:test("math-utils")` (also `$trig_utils`); not in catalog |
 | `primitive-protos-tests` | `$proto_tests` | `$root_class` | `$pkg:test("primitive-protos")`; not in catalog |
