@@ -1,0 +1,10 @@
+{
+    "help_msg": {
+        "perms": "rc",
+        "value": [
+            "$generic_utils is the common parent of the stock *-utils packs (string, list, math, time, ...).",
+            "It has no verbs of its own. Children share this parent so isa($string_utils, $generic_utils) holds.",
+            "Install this pack before the other *-utils packs; $pkg:install does that automatically."
+        ]
+    }
+}

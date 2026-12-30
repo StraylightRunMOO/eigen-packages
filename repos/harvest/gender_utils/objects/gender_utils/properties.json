@@ -1,0 +1,245 @@
+{
+    "is_plural": {
+        "perms": "rc",
+        "owner": "$hacker",
+        "value": [
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            1,
+            1,
+            1,
+            1,
+            1
+        ]
+    },
+    "have": {
+        "perms": "rc",
+        "owner": "$hacker",
+        "value": [
+            "has",
+            "has",
+            "has",
+            "has",
+            "has",
+            "has",
+            "have",
+            "have",
+            "have",
+            "have",
+            "have"
+        ]
+    },
+    "be": {
+        "perms": "rc",
+        "owner": "$hacker",
+        "value": [
+            "is",
+            "is",
+            "is",
+            "is",
+            "is",
+            "is",
+            "are",
+            "am",
+            "are",
+            "are",
+            "are"
+        ]
+    },
+    "pronouns": {
+        "perms": "rc",
+        "owner": "$hacker",
+        "value": [
+            "ps",
+            "po",
+            "pp",
+            "pq",
+            "pr",
+            "psc",
+            "poc",
+            "ppc",
+            "pqc",
+            "prc"
+        ]
+    },
+    "genders": {
+        "perms": "rc",
+        "owner": "$hacker",
+        "value": [
+            "neuter",
+            "male",
+            "female",
+            "either",
+            "Spivak",
+            "splat",
+            "plural",
+            "egotistical",
+            "royal",
+            "2nd"
+        ]
+    },
+    "ps": {
+        "perms": "rc",
+        "owner": "$hacker",
+        "value": [
+            "it",
+            "he",
+            "she",
+            "s/he",
+            "e",
+            "*e",
+            "they",
+            "I",
+            "we",
+            "you"
+        ]
+    },
+    "po": {
+        "perms": "rc",
+        "owner": "$hacker",
+        "value": [
+            "it",
+            "him",
+            "her",
+            "him/her",
+            "em",
+            "h*",
+            "them",
+            "me",
+            "us",
+            "you"
+        ]
+    },
+    "pp": {
+        "perms": "rc",
+        "owner": "$hacker",
+        "value": [
+            "its",
+            "his",
+            "her",
+            "his/her",
+            "eir",
+            "h*",
+            "their",
+            "my",
+            "our",
+            "your"
+        ]
+    },
+    "pq": {
+        "perms": "rc",
+        "owner": "$hacker",
+        "value": [
+            "its",
+            "his",
+            "hers",
+            "his/hers",
+            "eirs",
+            "h*s",
+            "theirs",
+            "mine",
+            "ours",
+            "yours"
+        ]
+    },
+    "pr": {
+        "perms": "rc",
+        "owner": "$hacker",
+        "value": [
+            "itself",
+            "himself",
+            "herself",
+            "(him/her)self",
+            "emself",
+            "h*self",
+            "themselves",
+            "myself",
+            "ourselves",
+            "yourself"
+        ]
+    },
+    "psc": {
+        "perms": "rc",
+        "owner": "$hacker",
+        "value": [
+            "It",
+            "He",
+            "She",
+            "S/He",
+            "E",
+            "*E",
+            "They",
+            "I",
+            "We",
+            "You"
+        ]
+    },
+    "poc": {
+        "perms": "rc",
+        "owner": "$hacker",
+        "value": [
+            "It",
+            "Him",
+            "Her",
+            "Him/Her",
+            "Em",
+            "H*",
+            "Them",
+            "Me",
+            "Us",
+            "You"
+        ]
+    },
+    "ppc": {
+        "perms": "rc",
+        "owner": "$hacker",
+        "value": [
+            "Its",
+            "His",
+            "Her",
+            "His/Her",
+            "Eir",
+            "H*",
+            "Their",
+            "My",
+            "Our",
+            "Your"
+        ]
+    },
+    "pqc": {
+        "perms": "rc",
+        "owner": "$hacker",
+        "value": [
+            "Its",
+            "His",
+            "Hers",
+            "His/Hers",
+            "Eirs",
+            "H*s",
+            "Theirs",
+            "Mine",
+            "Ours",
+            "Yours"
+        ]
+    },
+    "prc": {
+        "perms": "rc",
+        "owner": "$hacker",
+        "value": [
+            "Itself",
+            "Himself",
+            "Herself",
+            "(Him/Her)self",
+            "Emself",
+            "H*self",
+            "Themselves",
+            "Myself",
+            "Ourselves",
+            "Yourself"
+        ]
+    }
+}

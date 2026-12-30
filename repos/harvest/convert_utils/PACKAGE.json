@@ -1,0 +1,15 @@
+{
+    "name": "convert_utils",
+    "version": "toastcore",
+    "license": "",
+    "objects": [
+        "convert_utils"
+    ],
+    "depends": [],
+    "exclude_props": [
+        "location",
+        "contents",
+        "last_move",
+        "position"
+    ]
+}

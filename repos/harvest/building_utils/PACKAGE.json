@@ -1,0 +1,15 @@
+{
+    "name": "building_utils",
+    "version": "toastcore",
+    "license": "",
+    "objects": [
+        "building_utils"
+    ],
+    "depends": [],
+    "exclude_props": [
+        "location",
+        "contents",
+        "last_move",
+        "position"
+    ]
+}

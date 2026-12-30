@@ -1,0 +1,15 @@
+{
+    "name": "trig_utils",
+    "version": "toastcore",
+    "license": "",
+    "objects": [
+        "math_utils"
+    ],
+    "depends": [],
+    "exclude_props": [
+        "location",
+        "contents",
+        "last_move",
+        "position"
+    ]
+}

@@ -1,0 +1,15 @@
+{
+    "name": "math_utils",
+    "version": "sr",
+    "license": "",
+    "objects": [
+        "math_utils"
+    ],
+    "depends": [],
+    "exclude_props": [
+        "location",
+        "contents",
+        "last_move",
+        "position"
+    ]
+}

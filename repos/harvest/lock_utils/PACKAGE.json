@@ -1,0 +1,15 @@
+{
+    "name": "lock_utils",
+    "version": "toastcore",
+    "license": "",
+    "objects": [
+        "lock_utils"
+    ],
+    "depends": [],
+    "exclude_props": [
+        "location",
+        "contents",
+        "last_move",
+        "position"
+    ]
+}

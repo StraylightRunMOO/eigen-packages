@@ -1,0 +1,15 @@
+{
+    "name": "wiz_utils",
+    "version": "toastcore",
+    "license": "",
+    "objects": [
+        "wiz_utils"
+    ],
+    "depends": [],
+    "exclude_props": [
+        "location",
+        "contents",
+        "last_move",
+        "position"
+    ]
+}

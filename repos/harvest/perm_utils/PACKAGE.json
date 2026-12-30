@@ -1,0 +1,15 @@
+{
+    "name": "perm_utils",
+    "version": "toastcore",
+    "license": "",
+    "objects": [
+        "perm_utils"
+    ],
+    "depends": [],
+    "exclude_props": [
+        "location",
+        "contents",
+        "last_move",
+        "position"
+    ]
+}

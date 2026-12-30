@@ -1,0 +1,38 @@
+{
+    "name": "building_utils",
+    "version": "1.0.0",
+    "license": "MIT",
+    "objects": [
+        "building_utils"
+    ],
+    "depends": [
+        "generic-utils",
+        "command-utils",
+        "list-utils",
+        "object-utils",
+        "perm-utils",
+        "quota-utils",
+        "string-utils"
+    ],
+    "exclude_props": [
+        "location",
+        "contents",
+        "last_move",
+        "position"
+    ],
+    "cored_refs": [
+        "container",
+        "exit",
+        "feature",
+        "generic_db",
+        "generic_help",
+        "generic_options",
+        "mail_recipient",
+        "note",
+        "player",
+        "recycler",
+        "room",
+        "thing"
+    ],
+    "test": "building-utils-tests"
+}

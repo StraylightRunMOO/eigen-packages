@@ -1,0 +1,15 @@
+{
+    "name": "gender_utils",
+    "version": "toastcore",
+    "license": "",
+    "objects": [
+        "gender_utils"
+    ],
+    "depends": [],
+    "exclude_props": [
+        "location",
+        "contents",
+        "last_move",
+        "position"
+    ]
+}

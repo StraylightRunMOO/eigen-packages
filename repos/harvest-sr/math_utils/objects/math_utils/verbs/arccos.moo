@@ -1,0 +1,16 @@
+@verb math_utils:arccos acos this none this rxd
+@program math_utils:arccos acos
+// Copied from Trig_Utils (#25800):arccos by Obvious (#54879) Fri Nov 17 06:08:08 1995 PST
+given = args[1];
+if (typeof(given) == FLOAT)
+  return acos(given);
+endif
+arcsin = this:arcsin(given);
+degrees = 89 - arcsin[1];
+minutes = 60 - arcsin[2];
+if (minutes > 60)
+  minutes = minutes - 60;
+  degrees = degrees + 1;
+endif
+return {degrees, minutes};
+.

@@ -1,0 +1,12 @@
+{
+    "id": "math_utils",
+    "name": "Math Utilities",
+    "cored": "math_utils",
+    "parents": [
+        "$generic_utils"
+    ],
+    "flags": [
+        "writable"
+    ],
+    "owner": "$hacker"
+}

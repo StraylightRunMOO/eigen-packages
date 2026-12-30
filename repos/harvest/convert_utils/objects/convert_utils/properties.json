@@ -1,0 +1,1970 @@
+{
+    "basic_units": {
+        "perms": "r",
+        "owner": "$hacker",
+        "value": [
+            "m",
+            "kg",
+            "s",
+            "coul",
+            "candela",
+            "radian",
+            "bit",
+            "erlang",
+            "kelvin"
+        ]
+    },
+    "pi": {
+        "perms": "r",
+        "owner": "$hacker",
+        "value": "3.14159265358979323846264338327950288"
+    },
+    "c": {
+        "perms": "r",
+        "owner": "$hacker",
+        "value": "2.99792458e8 m/sec"
+    },
+    "g": {
+        "perms": "r",
+        "owner": "$hacker",
+        "value": "9.80665 m/sec2"
+    },
+    "au": {
+        "perms": "r",
+        "owner": "$hacker",
+        "value": "1.49599e11 m"
+    },
+    "mole": {
+        "perms": "r",
+        "owner": "$hacker",
+        "value": "6.022045e23"
+    },
+    "e": {
+        "perms": "r",
+        "owner": "$hacker",
+        "value": "1.6020e-19 coul"
+    },
+    "abcoulomb": {
+        "perms": "r",
+        "owner": "$hacker",
+        "value": "10 coul"
+    },
+    "force": {
+        "perms": "r",
+        "owner": "$hacker",
+        "value": "g"
+    },
+    "slug": {
+        "perms": "r",
+        "owner": "$hacker",
+        "value": "lb g sec2/ft"
+    },
+    "mercury": {
+        "perms": "r",
+        "owner": "$hacker",
+        "value": "1.3157895 atm/m"
+    },
+    "hg": {
+        "perms": "r",
+        "owner": "$hacker",
+        "value": "mercury"
+    },
+    "torr": {
+        "perms": "r",
+        "owner": "$hacker",
+        "value": "mm hg"
+    },
+    "%": {
+        "perms": "r",
+        "owner": "$hacker",
+        "value": "1|100"
+    },
+    "percent": {
+        "perms": "r",
+        "owner": "$hacker",
+        "value": "%"
+    },
+    "cg": {
+        "perms": "r",
+        "owner": "$hacker",
+        "value": "centigram"
+    },
+    "atmosphere": {
+        "perms": "r",
+        "owner": "$hacker",
+        "value": "1.01325 bar"
+    },
+    "atm": {
+        "perms": "r",
+        "owner": "$hacker",
+        "value": "atmosphere"
+    },
+    "psi": {
+        "perms": "r",
+        "owner": "$hacker",
+        "value": "lb g/in2"
+    },
+    "bar": {
+        "perms": "r",
+        "owner": "$hacker",
+        "value": "1e6 dyne/cm2"
+    },
+    "chemamu": {
+        "perms": "r",
+        "owner": "$hacker",
+        "value": "1.66024e-24 g"
+    },
+    "physamu": {
+        "perms": "r",
+        "owner": "$hacker",
+        "value": "1.65979e-24 g"
+    },
+    "amu": {
+        "perms": "r",
+        "owner": "$hacker",
+        "value": "chemamu"
+    },
+    "chemdalton": {
+        "perms": "r",
+        "owner": "$hacker",
+        "value": "chemamu"
+    },
+    "dalton": {
+        "perms": "r",
+        "owner": "$hacker",
+        "value": "chemamu"
+    },
+    "physdalton": {
+        "perms": "r",
+        "owner": "$hacker",
+        "value": "physamu"
+    },
+    "dozen": {
+        "perms": "r",
+        "owner": "$hacker",
+        "value": "12"
+    },
+    "bakersdozen": {
+        "perms": "r",
+        "owner": "$hacker",
+        "value": "13"
+    },
+    "quire": {
+        "perms": "r",
+        "owner": "$hacker",
+        "value": "25"
+    },
+    "ream": {
+        "perms": "r",
+        "owner": "$hacker",
+        "value": "500"
+    },
+    "gross": {
+        "perms": "r",
+        "owner": "$hacker",
+        "value": "144"
+    },
+    "hertz": {
+        "perms": "r",
+        "owner": "$hacker",
+        "value": "1/sec"
+    },
+    "cps": {
+        "perms": "r",
+        "owner": "$hacker",
+        "value": "hertz"
+    },
+    "hz": {
+        "perms": "r",
+        "owner": "$hacker",
+        "value": "hertz"
+    },
+    "khz": {
+        "perms": "r",
+        "owner": "$hacker",
+        "value": "kilohz"
+    },
+    "mhz": {
+        "perms": "r",
+        "owner": "$hacker",
+        "value": "megahz"
+    },
+    "rutherford": {
+        "perms": "r",
+        "owner": "$hacker",
+        "value": "1e6/sec"
+    },
+    "degree": {
+        "perms": "r",
+        "owner": "$hacker",
+        "value": "1|180 pi radian"
+    },
+    "circle": {
+        "perms": "r",
+        "owner": "$hacker",
+        "value": "2 pi radian"
+    },
+    "turn": {
+        "perms": "r",
+        "owner": "$hacker",
+        "value": "2 pi radian"
+    },
+    "revolution": {
+        "perms": "r",
+        "owner": "$hacker",
+        "value": "360 degrees"
+    },
+    "rpm": {
+        "perms": "r",
+        "owner": "$hacker",
+        "value": "revolution/minute"
+    },
+    "grade": {
+        "perms": "r",
+        "owner": "$hacker",
+        "value": "1|400 circle"
+    },
+    "grad": {
+        "perms": "r",
+        "owner": "$hacker",
+        "value": "1|400 circle"
+    },
+    "sign": {
+        "perms": "r",
+        "owner": "$hacker",
+        "value": "1|12 circle"
+    },
+    "arcdeg": {
+        "perms": "r",
+        "owner": "$hacker",
+        "value": "1 degree"
+    },
+    "arcmin": {
+        "perms": "r",
+        "owner": "$hacker",
+        "value": "1|60 arcdeg"
+    },
+    "arcsec": {
+        "perms": "r",
+        "owner": "$hacker",
+        "value": "1|60 arcmin"
+    },
+    "karat": {
+        "perms": "r",
+        "owner": "$hacker",
+        "value": "1|24"
+    },
+    "proof": {
+        "perms": "r",
+        "owner": "$hacker",
+        "value": "1|200"
+    },
+    "mpg": {
+        "perms": "r",
+        "owner": "$hacker",
+        "value": "mile/gal"
+    },
+    "curie": {
+        "perms": "r",
+        "owner": "$hacker",
+        "value": "3.7e10/sec"
+    },
+    "stoke": {
+        "perms": "r",
+        "owner": "$hacker",
+        "value": "1 cm2/sec"
+    },
+    "steradian": {
+        "perms": "r",
+        "owner": "$hacker",
+        "value": "radian radian"
+    },
+    "sr": {
+        "perms": "r",
+        "owner": "$hacker",
+        "value": "steradian"
+    },
+    "sphere": {
+        "perms": "r",
+        "owner": "$hacker",
+        "value": "4 pi steradian"
+    },
+    "ps": {
+        "perms": "r",
+        "owner": "$hacker",
+        "value": "picosec"
+    },
+    "us": {
+        "perms": "r",
+        "owner": "$hacker",
+        "value": "microsec"
+    },
+    "ns": {
+        "perms": "r",
+        "owner": "$hacker",
+        "value": "nanosec"
+    },
+    "ms": {
+        "perms": "r",
+        "owner": "$hacker",
+        "value": "millisec"
+    },
+    "sec": {
+        "perms": "r",
+        "owner": "$hacker",
+        "value": "second"
+    },
+    "minute": {
+        "perms": "r",
+        "owner": "$hacker",
+        "value": "60 sec"
+    },
+    "min": {
+        "perms": "r",
+        "owner": "$hacker",
+        "value": "minute"
+    },
+    "hour": {
+        "perms": "r",
+        "owner": "$hacker",
+        "value": "60 min"
+    },
+    "hr": {
+        "perms": "r",
+        "owner": "$hacker",
+        "value": "hour"
+    },
+    "day": {
+        "perms": "r",
+        "owner": "$hacker",
+        "value": "24 hr"
+    },
+    "week": {
+        "perms": "r",
+        "owner": "$hacker",
+        "value": "7 day"
+    },
+    "quadrant": {
+        "perms": "r",
+        "owner": "$hacker",
+        "value": "5400 minute"
+    },
+    "fortnight": {
+        "perms": "r",
+        "owner": "$hacker",
+        "value": "14 day"
+    },
+    "year": {
+        "perms": "r",
+        "owner": "$hacker",
+        "value": "365.24219879 day"
+    },
+    "yr": {
+        "perms": "r",
+        "owner": "$hacker",
+        "value": "year"
+    },
+    "month": {
+        "perms": "r",
+        "owner": "$hacker",
+        "value": "1|12 year"
+    },
+    "mo": {
+        "perms": "r",
+        "owner": "$hacker",
+        "value": "month"
+    },
+    "decade": {
+        "perms": "r",
+        "owner": "$hacker",
+        "value": "10 year"
+    },
+    "century": {
+        "perms": "r",
+        "owner": "$hacker",
+        "value": "100 year"
+    },
+    "millenium": {
+        "perms": "r",
+        "owner": "$hacker",
+        "value": "1000 year"
+    },
+    "gm": {
+        "perms": "r",
+        "owner": "$hacker",
+        "value": "gram"
+    },
+    "myriagram": {
+        "perms": "r",
+        "owner": "$hacker",
+        "value": "10 kg"
+    },
+    "mg": {
+        "perms": "r",
+        "owner": "$hacker",
+        "value": "milligram"
+    },
+    "metricton": {
+        "perms": "r",
+        "owner": "$hacker",
+        "value": "1000 kg"
+    },
+    "gamma": {
+        "perms": "r",
+        "owner": "$hacker",
+        "value": "1e-6 g"
+    },
+    "metriccarat": {
+        "perms": "r",
+        "owner": "$hacker",
+        "value": "200 mg"
+    },
+    "quintal": {
+        "perms": "r",
+        "owner": "$hacker",
+        "value": "100 kg"
+    },
+    "lb": {
+        "perms": "r",
+        "owner": "$hacker",
+        "value": "0.45359237 kg"
+    },
+    "pound": {
+        "perms": "r",
+        "owner": "$hacker",
+        "value": "lb"
+    },
+    "lbf": {
+        "perms": "r",
+        "owner": "$hacker",
+        "value": "lb g"
+    },
+    "cental": {
+        "perms": "r",
+        "owner": "$hacker",
+        "value": "100 lb"
+    },
+    "stone": {
+        "perms": "r",
+        "owner": "$hacker",
+        "value": "14 lb"
+    },
+    "ounce": {
+        "perms": "r",
+        "owner": "$hacker",
+        "value": "1|16 lb"
+    },
+    "oz": {
+        "perms": "r",
+        "owner": "$hacker",
+        "value": "ounce"
+    },
+    "avdram": {
+        "perms": "r",
+        "owner": "$hacker",
+        "value": "1|16 oz"
+    },
+    "usdram": {
+        "perms": "r",
+        "owner": "$hacker",
+        "value": "1|8 oz"
+    },
+    "dram": {
+        "perms": "r",
+        "owner": "$hacker",
+        "value": "avdram"
+    },
+    "dr": {
+        "perms": "r",
+        "owner": "$hacker",
+        "value": "dram"
+    },
+    "grain": {
+        "perms": "r",
+        "owner": "$hacker",
+        "value": "1|7000 lb"
+    },
+    "gr": {
+        "perms": "r",
+        "owner": "$hacker",
+        "value": "grain"
+    },
+    "shortton": {
+        "perms": "r",
+        "owner": "$hacker",
+        "value": "2000 lb"
+    },
+    "ton": {
+        "perms": "r",
+        "owner": "$hacker",
+        "value": "shortton"
+    },
+    "longquarter": {
+        "perms": "r",
+        "owner": "$hacker",
+        "value": "28 lb"
+    },
+    "shortquarter": {
+        "perms": "r",
+        "owner": "$hacker",
+        "value": "500 lb"
+    },
+    "longton": {
+        "perms": "r",
+        "owner": "$hacker",
+        "value": "2240 lb"
+    },
+    "longhundredweight": {
+        "perms": "r",
+        "owner": "$hacker",
+        "value": "112 lb"
+    },
+    "shorthundredweight": {
+        "perms": "r",
+        "owner": "$hacker",
+        "value": "100 lb"
+    },
+    "wey": {
+        "perms": "r",
+        "owner": "$hacker",
+        "value": "252 lb"
+    },
+    "carat": {
+        "perms": "r",
+        "owner": "$hacker",
+        "value": "205.3 mg"
+    },
+    "scruple": {
+        "perms": "r",
+        "owner": "$hacker",
+        "value": "20 grain"
+    },
+    "pennyweight": {
+        "perms": "r",
+        "owner": "$hacker",
+        "value": "24 grain"
+    },
+    "apdram": {
+        "perms": "r",
+        "owner": "$hacker",
+        "value": "60 grain"
+    },
+    "apounce": {
+        "perms": "r",
+        "owner": "$hacker",
+        "value": "480 grain"
+    },
+    "appound": {
+        "perms": "r",
+        "owner": "$hacker",
+        "value": "5760 grain"
+    },
+    "cm": {
+        "perms": "r",
+        "owner": "$hacker",
+        "value": "centimeter"
+    },
+    "mm": {
+        "perms": "r",
+        "owner": "$hacker",
+        "value": "millimeter"
+    },
+    "km": {
+        "perms": "r",
+        "owner": "$hacker",
+        "value": "kilometer"
+    },
+    "parsec": {
+        "perms": "r",
+        "owner": "$hacker",
+        "value": "au radian/arcsec"
+    },
+    "pc": {
+        "perms": "r",
+        "owner": "$hacker",
+        "value": "parsec"
+    },
+    "nm": {
+        "perms": "r",
+        "owner": "$hacker",
+        "value": "nanometer"
+    },
+    "micron": {
+        "perms": "r",
+        "owner": "$hacker",
+        "value": "1e-6 meter"
+    },
+    "angstrom": {
+        "perms": "r",
+        "owner": "$hacker",
+        "value": "1e-8 meter"
+    },
+    "fermi": {
+        "perms": "r",
+        "owner": "$hacker",
+        "value": "1e-13 cm"
+    },
+    "point": {
+        "perms": "r",
+        "owner": "$hacker",
+        "value": "1|72.27 in"
+    },
+    "pica": {
+        "perms": "r",
+        "owner": "$hacker",
+        "value": "0.166044 inch"
+    },
+    "caliber": {
+        "perms": "r",
+        "owner": "$hacker",
+        "value": "0.01 in"
+    },
+    "barleycorn": {
+        "perms": "r",
+        "owner": "$hacker",
+        "value": "1|3 in"
+    },
+    "inch": {
+        "perms": "r",
+        "owner": "$hacker",
+        "value": "2.54 cm"
+    },
+    "in": {
+        "perms": "r",
+        "owner": "$hacker",
+        "value": "inch"
+    },
+    "mil": {
+        "perms": "r",
+        "owner": "$hacker",
+        "value": "0.001 in"
+    },
+    "palm": {
+        "perms": "r",
+        "owner": "$hacker",
+        "value": "3 in"
+    },
+    "hand": {
+        "perms": "r",
+        "owner": "$hacker",
+        "value": "4 in"
+    },
+    "span": {
+        "perms": "r",
+        "owner": "$hacker",
+        "value": "9 in"
+    },
+    "foot": {
+        "perms": "r",
+        "owner": "$hacker",
+        "value": "12 in"
+    },
+    "feet": {
+        "perms": "r",
+        "owner": "$hacker",
+        "value": "foot"
+    },
+    "ft": {
+        "perms": "r",
+        "owner": "$hacker",
+        "value": "foot"
+    },
+    "cubit": {
+        "perms": "r",
+        "owner": "$hacker",
+        "value": "18 in"
+    },
+    "pace": {
+        "perms": "r",
+        "owner": "$hacker",
+        "value": "30 inch"
+    },
+    "yard": {
+        "perms": "r",
+        "owner": "$hacker",
+        "value": "3 ft"
+    },
+    "yd": {
+        "perms": "r",
+        "owner": "$hacker",
+        "value": "yard"
+    },
+    "fathom": {
+        "perms": "r",
+        "owner": "$hacker",
+        "value": "6 ft"
+    },
+    "rod": {
+        "perms": "r",
+        "owner": "$hacker",
+        "value": "16.5 ft"
+    },
+    "rd": {
+        "perms": "r",
+        "owner": "$hacker",
+        "value": "rod"
+    },
+    "rope": {
+        "perms": "r",
+        "owner": "$hacker",
+        "value": "20 ft"
+    },
+    "ell": {
+        "perms": "r",
+        "owner": "$hacker",
+        "value": "45 in"
+    },
+    "skein": {
+        "perms": "r",
+        "owner": "$hacker",
+        "value": "360 feet"
+    },
+    "cable": {
+        "perms": "r",
+        "owner": "$hacker",
+        "value": "720 ft"
+    },
+    "furlong": {
+        "perms": "r",
+        "owner": "$hacker",
+        "value": "660 ft"
+    },
+    "nmile": {
+        "perms": "r",
+        "owner": "$hacker",
+        "value": "1852 m"
+    },
+    "nautmile": {
+        "perms": "r",
+        "owner": "$hacker",
+        "value": "nmile"
+    },
+    "bolt": {
+        "perms": "r",
+        "owner": "$hacker",
+        "value": "120 feet"
+    },
+    "mile": {
+        "perms": "r",
+        "owner": "$hacker",
+        "value": "5280 feet"
+    },
+    "mi": {
+        "perms": "r",
+        "owner": "$hacker",
+        "value": "mile"
+    },
+    "league": {
+        "perms": "r",
+        "owner": "$hacker",
+        "value": "3 mi"
+    },
+    "nautleague": {
+        "perms": "r",
+        "owner": "$hacker",
+        "value": "3 nmile"
+    },
+    "lightyear": {
+        "perms": "r",
+        "owner": "$hacker",
+        "value": "c yr"
+    },
+    "engineerschain": {
+        "perms": "r",
+        "owner": "$hacker",
+        "value": "100 ft"
+    },
+    "engineerslink": {
+        "perms": "r",
+        "owner": "$hacker",
+        "value": "0.01 engineerschain"
+    },
+    "gunterchain": {
+        "perms": "r",
+        "owner": "$hacker",
+        "value": "66 ft"
+    },
+    "gunterlink": {
+        "perms": "r",
+        "owner": "$hacker",
+        "value": "0.01 gunterchain"
+    },
+    "ramdenchain": {
+        "perms": "r",
+        "owner": "$hacker",
+        "value": "100 ft"
+    },
+    "ramdenlink": {
+        "perms": "r",
+        "owner": "$hacker",
+        "value": "0.01 ramdenchain"
+    },
+    "acre": {
+        "perms": "r",
+        "owner": "$hacker",
+        "value": "43560 ft2"
+    },
+    "rood": {
+        "perms": "r",
+        "owner": "$hacker",
+        "value": "0.25 acre"
+    },
+    "are": {
+        "perms": "r",
+        "owner": "$hacker",
+        "value": "100 m2"
+    },
+    "centare": {
+        "perms": "r",
+        "owner": "$hacker",
+        "value": "0.01 are"
+    },
+    "hectare": {
+        "perms": "r",
+        "owner": "$hacker",
+        "value": "100 are"
+    },
+    "barn": {
+        "perms": "r",
+        "owner": "$hacker",
+        "value": "1e-24 cm2"
+    },
+    "section": {
+        "perms": "r",
+        "owner": "$hacker",
+        "value": "mi2"
+    },
+    "township": {
+        "perms": "r",
+        "owner": "$hacker",
+        "value": "36 mi2"
+    },
+    "cc": {
+        "perms": "r",
+        "owner": "$hacker",
+        "value": "cm3"
+    },
+    "liter": {
+        "perms": "r",
+        "owner": "$hacker",
+        "value": "1000 cc"
+    },
+    "l": {
+        "perms": "r",
+        "owner": "$hacker",
+        "value": "liter"
+    },
+    "ml": {
+        "perms": "r",
+        "owner": "$hacker",
+        "value": "milliliter"
+    },
+    "registerton": {
+        "perms": "r",
+        "owner": "$hacker",
+        "value": "100 ft3"
+    },
+    "cord": {
+        "perms": "r",
+        "owner": "$hacker",
+        "value": "128 ft3"
+    },
+    "boardfoot": {
+        "perms": "r",
+        "owner": "$hacker",
+        "value": "144 in3"
+    },
+    "boardfeet": {
+        "perms": "r",
+        "owner": "$hacker",
+        "value": "boardfoot"
+    },
+    "cordfoot": {
+        "perms": "r",
+        "owner": "$hacker",
+        "value": "0.125 cord"
+    },
+    "cordfeet": {
+        "perms": "r",
+        "owner": "$hacker",
+        "value": "cordfoot"
+    },
+    "last": {
+        "perms": "r",
+        "owner": "$hacker",
+        "value": "80 bu"
+    },
+    "perch": {
+        "perms": "r",
+        "owner": "$hacker",
+        "value": "24.75 ft3"
+    },
+    "stere": {
+        "perms": "r",
+        "owner": "$hacker",
+        "value": "m3"
+    },
+    "cfs": {
+        "perms": "r",
+        "owner": "$hacker",
+        "value": "ft3/sec"
+    },
+    "gallon": {
+        "perms": "r",
+        "owner": "$hacker",
+        "value": "231 in3"
+    },
+    "imperial": {
+        "perms": "r",
+        "owner": "$hacker",
+        "value": "1.200949"
+    },
+    "gal": {
+        "perms": "r",
+        "owner": "$hacker",
+        "value": "gallon"
+    },
+    "quart": {
+        "perms": "r",
+        "owner": "$hacker",
+        "value": "1|4 gal"
+    },
+    "qt": {
+        "perms": "r",
+        "owner": "$hacker",
+        "value": "quart"
+    },
+    "magnum": {
+        "perms": "r",
+        "owner": "$hacker",
+        "value": "2 qt"
+    },
+    "pint": {
+        "perms": "r",
+        "owner": "$hacker",
+        "value": "1|2 qt"
+    },
+    "pt": {
+        "perms": "r",
+        "owner": "$hacker",
+        "value": "pint"
+    },
+    "cup": {
+        "perms": "r",
+        "owner": "$hacker",
+        "value": "1|2 pt"
+    },
+    "gill": {
+        "perms": "r",
+        "owner": "$hacker",
+        "value": "1|4 pt"
+    },
+    "fifth": {
+        "perms": "r",
+        "owner": "$hacker",
+        "value": "1|5 gal"
+    },
+    "firkin": {
+        "perms": "r",
+        "owner": "$hacker",
+        "value": "72 pint"
+    },
+    "barrel": {
+        "perms": "r",
+        "owner": "$hacker",
+        "value": "31.5 gal"
+    },
+    "petrbarrel": {
+        "perms": "r",
+        "owner": "$hacker",
+        "value": "42 gal"
+    },
+    "hogshead": {
+        "perms": "r",
+        "owner": "$hacker",
+        "value": "63 gal"
+    },
+    "hd": {
+        "perms": "r",
+        "owner": "$hacker",
+        "value": "hogshead"
+    },
+    "tun": {
+        "perms": "r",
+        "owner": "$hacker",
+        "value": "252 gal"
+    },
+    "kilderkin": {
+        "perms": "r",
+        "owner": "$hacker",
+        "value": "18 imperial gal"
+    },
+    "noggin": {
+        "perms": "r",
+        "owner": "$hacker",
+        "value": "1 imperial gill"
+    },
+    "floz": {
+        "perms": "r",
+        "owner": "$hacker",
+        "value": "1|4 gill"
+    },
+    "fldr": {
+        "perms": "r",
+        "owner": "$hacker",
+        "value": "1|32 gill"
+    },
+    "tablespoon": {
+        "perms": "r",
+        "owner": "$hacker",
+        "value": "4 fldr"
+    },
+    "teaspoon": {
+        "perms": "r",
+        "owner": "$hacker",
+        "value": "1|3 tablespoon"
+    },
+    "minim": {
+        "perms": "r",
+        "owner": "$hacker",
+        "value": "1|480 floz"
+    },
+    "pk": {
+        "perms": "r",
+        "owner": "$hacker",
+        "value": "peck"
+    },
+    "bushel": {
+        "perms": "r",
+        "owner": "$hacker",
+        "value": "8 dry gal"
+    },
+    "dry": {
+        "perms": "r",
+        "owner": "$hacker",
+        "value": "268.8025 in3/gallon"
+    },
+    "bu": {
+        "perms": "r",
+        "owner": "$hacker",
+        "value": "bushel"
+    },
+    "british": {
+        "perms": "r",
+        "owner": "$hacker",
+        "value": "277.4193|231"
+    },
+    "brbucket": {
+        "perms": "r",
+        "owner": "$hacker",
+        "value": "4 dry british gal"
+    },
+    "brpeck": {
+        "perms": "r",
+        "owner": "$hacker",
+        "value": "2 dry british gal"
+    },
+    "brbushel": {
+        "perms": "r",
+        "owner": "$hacker",
+        "value": "8 dry british gal"
+    },
+    "brfirkin": {
+        "perms": "r",
+        "owner": "$hacker",
+        "value": "1.125 brbushel"
+    },
+    "dryquartern": {
+        "perms": "r",
+        "owner": "$hacker",
+        "value": "2.272980 l"
+    },
+    "liqquarten": {
+        "perms": "r",
+        "owner": "$hacker",
+        "value": "0.1420613 l"
+    },
+    "butt": {
+        "perms": "r",
+        "owner": "$hacker",
+        "value": "126 gal"
+    },
+    "bag": {
+        "perms": "r",
+        "owner": "$hacker",
+        "value": "3 brbushels"
+    },
+    "brbarrel": {
+        "perms": "r",
+        "owner": "$hacker",
+        "value": "4.5 brbushels"
+    },
+    "seam": {
+        "perms": "r",
+        "owner": "$hacker",
+        "value": "8 brbushels"
+    },
+    "drachm": {
+        "perms": "r",
+        "owner": "$hacker",
+        "value": "3.551531 ml"
+    },
+    "newton": {
+        "perms": "r",
+        "owner": "$hacker",
+        "value": "kg m/sec2"
+    },
+    "pascal": {
+        "perms": "r",
+        "owner": "$hacker",
+        "value": "nt/m2"
+    },
+    "nt": {
+        "perms": "r",
+        "owner": "$hacker",
+        "value": "newton"
+    },
+    "joule": {
+        "perms": "r",
+        "owner": "$hacker",
+        "value": "nt m"
+    },
+    "cal": {
+        "perms": "r",
+        "owner": "$hacker",
+        "value": "4.1868 joule"
+    },
+    "gramcalorie": {
+        "perms": "r",
+        "owner": "$hacker",
+        "value": "cal"
+    },
+    "calorie": {
+        "perms": "r",
+        "owner": "$hacker",
+        "value": "cal"
+    },
+    "btu": {
+        "perms": "r",
+        "owner": "$hacker",
+        "value": "1054.35 joule"
+    },
+    "frigorie": {
+        "perms": "r",
+        "owner": "$hacker",
+        "value": "kilocal"
+    },
+    "kcal": {
+        "perms": "r",
+        "owner": "$hacker",
+        "value": "kilocal"
+    },
+    "kcalorie": {
+        "perms": "r",
+        "owner": "$hacker",
+        "value": "kilocal"
+    },
+    "langley": {
+        "perms": "r",
+        "owner": "$hacker",
+        "value": "cal/cm cm"
+    },
+    "dyne": {
+        "perms": "r",
+        "owner": "$hacker",
+        "value": "erg/cm"
+    },
+    "poundal": {
+        "perms": "r",
+        "owner": "$hacker",
+        "value": "ft lb/sec2"
+    },
+    "pdl": {
+        "perms": "r",
+        "owner": "$hacker",
+        "value": "poundal"
+    },
+    "erg": {
+        "perms": "r",
+        "owner": "$hacker",
+        "value": "1e-7 joule"
+    },
+    "horsepower": {
+        "perms": "r",
+        "owner": "$hacker",
+        "value": "550 ft lb g/sec"
+    },
+    "hp": {
+        "perms": "r",
+        "owner": "$hacker",
+        "value": "horsepower"
+    },
+    "poise": {
+        "perms": "r",
+        "owner": "$hacker",
+        "value": "gram/cm sec"
+    },
+    "reyn": {
+        "perms": "r",
+        "owner": "$hacker",
+        "value": "6.89476e-6 centipoise"
+    },
+    "rhe": {
+        "perms": "r",
+        "owner": "$hacker",
+        "value": "1/poise"
+    },
+    "coul": {
+        "perms": "r",
+        "owner": "$hacker",
+        "value": "coulomb"
+    },
+    "statcoul": {
+        "perms": "r",
+        "owner": "$hacker",
+        "value": "3.335635e-10 coul"
+    },
+    "ampere": {
+        "perms": "r",
+        "owner": "$hacker",
+        "value": "coul/sec"
+    },
+    "abampere": {
+        "perms": "r",
+        "owner": "$hacker",
+        "value": "10 amp"
+    },
+    "amp": {
+        "perms": "r",
+        "owner": "$hacker",
+        "value": "ampere"
+    },
+    "watt": {
+        "perms": "r",
+        "owner": "$hacker",
+        "value": "joule/sec"
+    },
+    "volt": {
+        "perms": "r",
+        "owner": "$hacker",
+        "value": "watt/amp"
+    },
+    "v": {
+        "perms": "r",
+        "owner": "$hacker",
+        "value": "volt"
+    },
+    "abvolt": {
+        "perms": "r",
+        "owner": "$hacker",
+        "value": "10 volt"
+    },
+    "statvolt": {
+        "perms": "r",
+        "owner": "$hacker",
+        "value": "299.7930 volt"
+    },
+    "ohm": {
+        "perms": "r",
+        "owner": "$hacker",
+        "value": "volt/amp"
+    },
+    "abohm": {
+        "perms": "r",
+        "owner": "$hacker",
+        "value": "10 ohm"
+    },
+    "mho": {
+        "perms": "r",
+        "owner": "$hacker",
+        "value": "1/ohm"
+    },
+    "abmho": {
+        "perms": "r",
+        "owner": "$hacker",
+        "value": "10 mho"
+    },
+    "siemens": {
+        "perms": "r",
+        "owner": "$hacker",
+        "value": "mho"
+    },
+    "farad": {
+        "perms": "r",
+        "owner": "$hacker",
+        "value": "coul/volt"
+    },
+    "abfarad": {
+        "perms": "r",
+        "owner": "$hacker",
+        "value": "10 farad"
+    },
+    "statfarad": {
+        "perms": "r",
+        "owner": "$hacker",
+        "value": "1.112646e-12 farad"
+    },
+    "pf": {
+        "perms": "r",
+        "owner": "$hacker",
+        "value": "picofarad"
+    },
+    "abhenry": {
+        "perms": "r",
+        "owner": "$hacker",
+        "value": "10 henry"
+    },
+    "henry": {
+        "perms": "r",
+        "owner": "$hacker",
+        "value": "sec2/farad"
+    },
+    "stathenry": {
+        "perms": "r",
+        "owner": "$hacker",
+        "value": "8.987584e11 henry"
+    },
+    "mh": {
+        "perms": "r",
+        "owner": "$hacker",
+        "value": "millihenry"
+    },
+    "weber": {
+        "perms": "r",
+        "owner": "$hacker",
+        "value": "volt sec"
+    },
+    "gauss": {
+        "perms": "r",
+        "owner": "$hacker",
+        "value": "maxwell/cm2"
+    },
+    "electronvolt": {
+        "perms": "r",
+        "owner": "$hacker",
+        "value": "e volt"
+    },
+    "ev": {
+        "perms": "r",
+        "owner": "$hacker",
+        "value": "e volt"
+    },
+    "kev": {
+        "perms": "r",
+        "owner": "$hacker",
+        "value": "1e3 ev"
+    },
+    "mev": {
+        "perms": "r",
+        "owner": "$hacker",
+        "value": "1e6 ev"
+    },
+    "bev": {
+        "perms": "r",
+        "owner": "$hacker",
+        "value": "1e9 ev"
+    },
+    "faraday": {
+        "perms": "r",
+        "owner": "$hacker",
+        "value": "9.648456e4coul"
+    },
+    "gilbert": {
+        "perms": "r",
+        "owner": "$hacker",
+        "value": "0.7957747154 amp"
+    },
+    "oersted": {
+        "perms": "r",
+        "owner": "$hacker",
+        "value": "1 gilbert / cm"
+    },
+    "oe": {
+        "perms": "r",
+        "owner": "$hacker",
+        "value": "oersted"
+    },
+    "cd": {
+        "perms": "r",
+        "owner": "$hacker",
+        "value": "candela"
+    },
+    "lumen": {
+        "perms": "r",
+        "owner": "$hacker",
+        "value": "cd sr"
+    },
+    "lux": {
+        "perms": "r",
+        "owner": "$hacker",
+        "value": "lumen/m2"
+    },
+    "footcandle": {
+        "perms": "r",
+        "owner": "$hacker",
+        "value": "lumen/ft2"
+    },
+    "footlambert": {
+        "perms": "r",
+        "owner": "$hacker",
+        "value": "cd/pi ft2"
+    },
+    "lambert": {
+        "perms": "r",
+        "owner": "$hacker",
+        "value": "cd/pi cm2"
+    },
+    "phot": {
+        "perms": "r",
+        "owner": "$hacker",
+        "value": "lumen/cm2"
+    },
+    "stilb": {
+        "perms": "r",
+        "owner": "$hacker",
+        "value": "cd/cm2"
+    },
+    "candle": {
+        "perms": "r",
+        "owner": "$hacker",
+        "value": "cd"
+    },
+    "engcandle": {
+        "perms": "r",
+        "owner": "$hacker",
+        "value": "1.04 cd"
+    },
+    "germancandle": {
+        "perms": "r",
+        "owner": "$hacker",
+        "value": "1.05 cd"
+    },
+    "carcel": {
+        "perms": "r",
+        "owner": "$hacker",
+        "value": "9.61 cd"
+    },
+    "hefnerunit": {
+        "perms": "r",
+        "owner": "$hacker",
+        "value": ".92 cd"
+    },
+    "candlepower": {
+        "perms": "r",
+        "owner": "$hacker",
+        "value": "12.566370 lumen"
+    },
+    "baud": {
+        "perms": "r",
+        "owner": "$hacker",
+        "value": "bit/sec"
+    },
+    "byte": {
+        "perms": "r",
+        "owner": "$hacker",
+        "value": "8 bit"
+    },
+    "kb": {
+        "perms": "r",
+        "owner": "$hacker",
+        "value": "1024 byte"
+    },
+    "mb": {
+        "perms": "r",
+        "owner": "$hacker",
+        "value": "1024 kb"
+    },
+    "gb": {
+        "perms": "r",
+        "owner": "$hacker",
+        "value": "1024 mb"
+    },
+    "word": {
+        "perms": "r",
+        "owner": "$hacker",
+        "value": "4 byte"
+    },
+    "long": {
+        "perms": "r",
+        "owner": "$hacker",
+        "value": "4 word"
+    },
+    "block": {
+        "perms": "r",
+        "owner": "$hacker",
+        "value": "512 byte"
+    },
+    "mph": {
+        "perms": "r",
+        "owner": "$hacker",
+        "value": "mile/hr"
+    },
+    "knot": {
+        "perms": "r",
+        "owner": "$hacker",
+        "value": "nmile/hr"
+    },
+    "brknot": {
+        "perms": "r",
+        "owner": "$hacker",
+        "value": "6080 ft/hr"
+    },
+    "mach": {
+        "perms": "r",
+        "owner": "$hacker",
+        "value": "331.45 m/sec"
+    },
+    "energy": {
+        "perms": "r",
+        "owner": "$hacker",
+        "value": "c2"
+    },
+    "ccs": {
+        "perms": "r",
+        "owner": "$hacker",
+        "value": "1|36 erlang"
+    },
+    "peck": {
+        "perms": "r",
+        "owner": "$hacker",
+        "value": "2 dry gallon"
+    },
+    "arpentcan": {
+        "perms": "r",
+        "owner": "$hacker",
+        "value": "27.52 mi"
+    },
+    "apostilb": {
+        "perms": "r",
+        "owner": "$hacker",
+        "value": "cd/pi m2"
+    },
+    "arpentlin": {
+        "perms": "r",
+        "owner": "$hacker",
+        "value": "191.835 ft"
+    },
+    "atomicmassunit": {
+        "perms": "r",
+        "owner": "$hacker",
+        "value": "amu"
+    },
+    "barie": {
+        "perms": "r",
+        "owner": "$hacker",
+        "value": "1e-1 nt/m2"
+    },
+    "barye": {
+        "perms": "r",
+        "owner": "$hacker",
+        "value": "1e-1 nt/m2"
+    },
+    "biot": {
+        "perms": "r",
+        "owner": "$hacker",
+        "value": "10 amp"
+    },
+    "blondel": {
+        "perms": "r",
+        "owner": "$hacker",
+        "value": "cd/pi m2"
+    },
+    "bottommeasure": {
+        "perms": "r",
+        "owner": "$hacker",
+        "value": "1|40 in"
+    },
+    "refrigeration": {
+        "perms": "r",
+        "owner": "$hacker",
+        "value": "12000 but/ton hr"
+    },
+    "centesimalminute": {
+        "perms": "r",
+        "owner": "$hacker",
+        "value": "1e-2 grade"
+    },
+    "centesimalsecond": {
+        "perms": "r",
+        "owner": "$hacker",
+        "value": "1e-4 grade"
+    },
+    "chain": {
+        "perms": "r",
+        "owner": "$hacker",
+        "value": "gunterchain"
+    },
+    "circularinch": {
+        "perms": "r",
+        "owner": "$hacker",
+        "value": "1|4 pi in2"
+    },
+    "circularmil": {
+        "perms": "r",
+        "owner": "$hacker",
+        "value": "1e-6|4 pi in2"
+    },
+    "clusec": {
+        "perms": "r",
+        "owner": "$hacker",
+        "value": "1e-8 mm hg m3/s"
+    },
+    "coomb": {
+        "perms": "r",
+        "owner": "$hacker",
+        "value": "4 bu"
+    },
+    "crith": {
+        "perms": "r",
+        "owner": "$hacker",
+        "value": "9.06e-2 gram"
+    },
+    "dioptre": {
+        "perms": "r",
+        "owner": "$hacker",
+        "value": "1/m"
+    },
+    "displacementton": {
+        "perms": "r",
+        "owner": "$hacker",
+        "value": "35 ft3"
+    },
+    "dopplezentner": {
+        "perms": "r",
+        "owner": "$hacker",
+        "value": "100 kg"
+    },
+    "equivalentfootcandle": {
+        "perms": "r",
+        "owner": "$hacker",
+        "value": "lumen/pi ft2"
+    },
+    "equivalentlux": {
+        "perms": "r",
+        "owner": "$hacker",
+        "value": "lumen/pi m2"
+    },
+    "equivalentphot": {
+        "perms": "r",
+        "owner": "$hacker",
+        "value": "cd/pi cm2"
+    },
+    "finger": {
+        "perms": "r",
+        "owner": "$hacker",
+        "value": "7|8 in"
+    },
+    "franklin": {
+        "perms": "r",
+        "owner": "$hacker",
+        "value": "3.33564e-10 coul"
+    },
+    "galileo": {
+        "perms": "r",
+        "owner": "$hacker",
+        "value": "1e-2 m/sec2"
+    },
+    "geographicalmile": {
+        "perms": "r",
+        "owner": "$hacker",
+        "value": "nmile"
+    },
+    "hefnercandle": {
+        "perms": "r",
+        "owner": "$hacker",
+        "value": "hefnerunit"
+    },
+    "homestead": {
+        "perms": "r",
+        "owner": "$hacker",
+        "value": "1|4 mi2"
+    },
+    "hyl": {
+        "perms": "r",
+        "owner": "$hacker",
+        "value": "gram force sec2/m"
+    },
+    "imaginarycubicfoot": {
+        "perms": "r",
+        "owner": "$hacker",
+        "value": "1.4 ft3"
+    },
+    "jeroboam": {
+        "perms": "r",
+        "owner": "$hacker",
+        "value": "4|5 gal"
+    },
+    "line": {
+        "perms": "r",
+        "owner": "$hacker",
+        "value": "1|12 in"
+    },
+    "link": {
+        "perms": "r",
+        "owner": "$hacker",
+        "value": "66|100 ft"
+    },
+    "lusec": {
+        "perms": "r",
+        "owner": "$hacker",
+        "value": "1e-6 mm hg m3/s"
+    },
+    "marineleague": {
+        "perms": "r",
+        "owner": "$hacker",
+        "value": "3nmile"
+    },
+    "maxwell": {
+        "perms": "r",
+        "owner": "$hacker",
+        "value": "1e-8 weber"
+    },
+    "mgd": {
+        "perms": "r",
+        "owner": "$hacker",
+        "value": "megagal/day"
+    },
+    "minersinch": {
+        "perms": "r",
+        "owner": "$hacker",
+        "value": "1.5 ft3/min"
+    },
+    "nail": {
+        "perms": "r",
+        "owner": "$hacker",
+        "value": "1|16 yd"
+    },
+    "nit": {
+        "perms": "r",
+        "owner": "$hacker",
+        "value": "cd/m2"
+    },
+    "nox": {
+        "perms": "r",
+        "owner": "$hacker",
+        "value": "1e-3 lux"
+    },
+    "pieze": {
+        "perms": "r",
+        "owner": "$hacker",
+        "value": "1e3 nt/mt2"
+    },
+    "pipe": {
+        "perms": "r",
+        "owner": "$hacker",
+        "value": "4 barrel"
+    },
+    "pole": {
+        "perms": "r",
+        "owner": "$hacker",
+        "value": "rd"
+    },
+    "quarter": {
+        "perms": "r",
+        "owner": "$hacker",
+        "value": "9 in"
+    },
+    "quartersection": {
+        "perms": "r",
+        "owner": "$hacker",
+        "value": "1|4 mi2"
+    },
+    "ra": {
+        "perms": "r",
+        "owner": "$hacker",
+        "value": "100 erg/gram"
+    },
+    "rankine": {
+        "perms": "r",
+        "owner": "$hacker",
+        "value": "1.8 kelvin"
+    },
+    "rehoboam": {
+        "perms": "r",
+        "owner": "$hacker",
+        "value": "156 floz"
+    },
+    "rontgen": {
+        "perms": "r",
+        "owner": "$hacker",
+        "value": "2.58e-4 curie/kg"
+    },
+    "rydberg": {
+        "perms": "r",
+        "owner": "$hacker",
+        "value": "1.36054e1 ev"
+    },
+    "sabin": {
+        "perms": "r",
+        "owner": "$hacker",
+        "value": "1 ft2"
+    },
+    "shippington": {
+        "perms": "r",
+        "owner": "$hacker",
+        "value": "40 ft3"
+    },
+    "sigma": {
+        "perms": "r",
+        "owner": "$hacker",
+        "value": "microsec"
+    },
+    "skot": {
+        "perms": "r",
+        "owner": "$hacker",
+        "value": "1e-3 apostilb"
+    },
+    "spat": {
+        "perms": "r",
+        "owner": "$hacker",
+        "value": "sphere"
+    },
+    "spindle": {
+        "perms": "r",
+        "owner": "$hacker",
+        "value": "14400 yd"
+    },
+    "square": {
+        "perms": "r",
+        "owner": "$hacker",
+        "value": "100 ft2"
+    },
+    "sthene": {
+        "perms": "r",
+        "owner": "$hacker",
+        "value": "1e3 nt"
+    },
+    "tesla": {
+        "perms": "r",
+        "owner": "$hacker",
+        "value": "weber/m2"
+    },
+    "thermie": {
+        "perms": "r",
+        "owner": "$hacker",
+        "value": "1e6 cal"
+    },
+    "timberfoot": {
+        "perms": "r",
+        "owner": "$hacker",
+        "value": "ft3"
+    },
+    "tonne": {
+        "perms": "r",
+        "owner": "$hacker",
+        "value": "1e6 gram"
+    },
+    "water": {
+        "perms": "r",
+        "owner": "$hacker",
+        "value": "0.22491|2.54 kg/m2 sec2"
+    },
+    "xunit": {
+        "perms": "r",
+        "owner": "$hacker",
+        "value": "1.00202e-13 m"
+    },
+    "k": {
+        "perms": "r",
+        "owner": "$hacker",
+        "value": "1.38047e-16 erg/kelvin"
+    },
+    "puncheon": {
+        "perms": "r",
+        "owner": "$hacker",
+        "value": "84 gal"
+    },
+    "tnt": {
+        "perms": "r",
+        "owner": "$hacker",
+        "value": "4.6e6 m2/sec2"
+    },
+    "basic_units_template": {
+        "perms": "r",
+        "owner": "$hacker",
+        "value": [
+            [
+                "m",
+                0
+            ],
+            [
+                "kg",
+                0
+            ],
+            [
+                "s",
+                0
+            ],
+            [
+                "coul",
+                0
+            ],
+            [
+                "candela",
+                0
+            ],
+            [
+                "radian",
+                0
+            ],
+            [
+                "bit",
+                0
+            ],
+            [
+                "erlang",
+                0
+            ],
+            [
+                "kelvin",
+                0
+            ]
+        ]
+    },
+    "meter": {
+        "perms": "r",
+        "owner": "$hacker",
+        "value": "m"
+    },
+    "gram": {
+        "perms": "r",
+        "owner": "$hacker",
+        "value": "1|1000 kg"
+    },
+    "second": {
+        "perms": "r",
+        "owner": "$hacker",
+        "value": "s"
+    },
+    "inches": {
+        "perms": "r",
+        "owner": "$hacker",
+        "value": "inch"
+    },
+    "sennight": {
+        "perms": "r",
+        "owner": "$hacker",
+        "value": "1 week"
+    },
+    "cubichectare": {
+        "perms": "r",
+        "owner": "$hacker",
+        "value": "1000000 m3"
+    },
+    "astronomicalunit": {
+        "perms": "r",
+        "value": "au"
+    },
+    "fluidounce": {
+        "perms": "r",
+        "value": "floz"
+    },
+    "tsp": {
+        "perms": "r",
+        "value": "teaspoon"
+    },
+    "tbsp": {
+        "perms": "r",
+        "value": "tablespoon"
+    }
+}

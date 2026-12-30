@@ -1,0 +1,23 @@
+{
+    "classes": {
+        "perms": "rc",
+        "value": []
+    },
+    "class_string": {
+        "perms": "rc",
+        "value": [
+            "p",
+            "R",
+            "E",
+            "N",
+            "C",
+            "T",
+            "F",
+            "M",
+            "H",
+            "D",
+            "U",
+            "O"
+        ]
+    }
+}

@@ -1,0 +1,163 @@
+** LambdaMOO Database, Format Version 1 **
+3
+3
+0
+1
+2
+#0
+System Object
+
+24
+2
+-1
+-1
+-1
+1
+-1
+-1
+1
+do_login_command
+2
+173
+-1
+1
+root_class
+1
+1
+1
+2
+1
+#1
+Root Class
+
+40
+2
+-1
+-1
+-1
+-1
+-1
+-1
+0
+0
+0
+#2
+Wizard
+
+7
+2
+-1
+-1
+-1
+1
+-1
+-1
+2
+eval
+2
+93
+-2
+pkg
+2
+93
+-2
+0
+0
+#0:0
+return #2;
+.
+#2:0
+answer = eval("return " + argstr + ";");
+if (answer[1])
+  notify(player, tostr("=> ", toliteral(answer[2])));
+else
+  for line in (answer[2])
+    notify(player, line);
+  endfor
+endif
+.
+#2:1
+cat = `$pkg.catalog ! ANY => {"hello-utils", "generic-utils", "string-utils", "list-utils", "set-utils", "math-utils", "time-utils", "match-utils", "object-utils", "code-utils", "command-utils", "perm-utils", "seq-utils", "lock-utils", "gender-utils", "building-utils", "convert-utils", "edit-utils", "ansi-utils", "matrix-utils", "menu-utils", "quota-utils", "object-quota-utils", "wiz-utils", "eigen-pkg"}';
+n = length(args);
+if (n == 0)
+  notify(player, "EigenMOO package picker. Packs live in packs/ (catalog) or repos/.");
+  for p in (cat)
+    notify(player, "  " + p);
+  endfor
+  notify(player, "Usage: pkg <name|url>  |  pkg all  |  pkg review <name>  |  pkg test <name>  |  pkg update <name>  |  pkg remove <name>  |  pkg status");
+  return cat;
+endif
+cmd = tostr(args[1]);
+if (valid(`$pkg ! ANY => #-1'))
+  if (cmd == "review")
+    if (n < 2)
+      notify(player, "Usage: pkg review <name>");
+      return 0;
+    endif
+    result = $pkg:review(tostr(args[2]));
+  elseif (cmd == "update")
+    if (n < 2)
+      notify(player, "Usage: pkg update <name>");
+      return 0;
+    endif
+    result = $pkg:update(tostr(args[2]));
+  elseif (cmd == "remove" || cmd == "uninstall")
+    if (n < 2)
+      notify(player, "Usage: pkg remove <name>");
+      return 0;
+    endif
+    result = $pkg:remove(tostr(args[2]));
+  elseif (cmd == "test")
+    if (n < 2)
+      notify(player, "Usage: pkg test <name>");
+      return 0;
+    endif
+    result = $pkg:test(tostr(args[2]));
+  elseif (cmd == "status")
+    result = $pkg:status();
+  elseif (cmd == "list")
+    result = $pkg:list();
+  else
+    result = $pkg:install(cmd);
+  endif
+  notify(player, toliteral(result));
+  return result;
+endif
+opts = ["cored" -> 1];
+if (cmd == "all" || cmd == "*")
+  fails = {};
+  for p in (cat)
+    r = snap_apply(p, opts);
+    notify(player, p + " => " + toliteral(r["ok"]));
+    if (!r["ok"])
+      fails = {@fails, p};
+    endif
+  endfor
+  result = fails ? ["ok" -> 0, "failed" -> fails] | ["ok" -> 1, "installed" -> cat];
+  notify(player, toliteral(result));
+  return result;
+endif
+review = 0;
+name = cmd;
+if (name == "review")
+  if (n < 2)
+    notify(player, "Usage: pkg review <name>");
+    return 0;
+  endif
+  name = tostr(args[2]);
+  review = 1;
+endif
+if (!review && name != "generic-utils" && index(name, "utils") && !valid(`#0.generic_utils ! ANY => #-1'))
+  r = snap_apply("generic-utils", opts);
+  if (!r["ok"])
+    notify(player, toliteral(r));
+    return r;
+  endif
+endif
+result = review ? snap_plan(name, opts) | snap_apply(name, opts);
+notify(player, toliteral(result));
+return result;
+.
+0 clocks
+0 queued tasks
+0 suspended tasks

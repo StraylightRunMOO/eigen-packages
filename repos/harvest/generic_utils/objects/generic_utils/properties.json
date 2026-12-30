@@ -1,0 +1,8 @@
+{
+    "help_msg": {
+        "perms": "rc",
+        "value": [
+            "This is the Generic Utility Object.  One presumes it should have text in it explaining the use of the utility object in question."
+        ]
+    }
+}

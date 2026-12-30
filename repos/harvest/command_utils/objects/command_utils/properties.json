@@ -1,0 +1,11 @@
+{
+    "lag_samples": {
+        "perms": "r",
+        "value": []
+    },
+    "feature_task": {
+        "perms": "",
+        "owner": "$hacker",
+        "value": "hey, neat, no feature verbs have been run yet!"
+    }
+}

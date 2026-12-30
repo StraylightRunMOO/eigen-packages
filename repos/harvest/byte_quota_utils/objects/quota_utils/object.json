@@ -1,0 +1,12 @@
+{
+    "id": "quota_utils",
+    "name": "Byte Quota Utilities",
+    "cored": "quota_utils",
+    "parents": [
+        "$generic_utils"
+    ],
+    "flags": [
+        "writable"
+    ],
+    "owner": "$hacker"
+}
